@@ -14,6 +14,12 @@
 
 ---
 
+## Live Demo
+
+Check out the live demo here: https://nexus-ui-formfield.vercel.app
+
+---
+
 ## ✨ Features
 
 - 🎨 **Floating Labels** - Smooth animated labels that float above the input
