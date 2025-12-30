@@ -185,6 +185,10 @@ function ContactForm() {
 }
 ```
 
+## Buy Now
+
+Get the premium version here: https://yousafiqbal3.gumroad.com/l/xbqgl
+
 ## 🎯 Requirements
 
 - React 18+ or React 19+
